@@ -1,0 +1,182 @@
+body{
+    margin :0;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    line-height: 1.5rem;
+    font-size: 18px;
+    background-image: url(images/bg-intro-desktop.png);
+}
+
+header{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.girl-dev{
+    width:100%;
+    height: 400px;
+}
+
+h1{
+    position: absolute;
+    top: 350px;
+    right: 100px;
+    color: rgb(62, 56, 56);
+}
+h2{
+    color: rgb(77, 51, 51);
+}
+
+nav{
+    padding: 20px;
+    box-sizing: border-box;
+    width: 500px;
+    justify-content: space-between;
+   position: absolute;
+   right: 5px;
+   top: 2px;
+}
+
+a{
+    text-decoration: none;
+    color: darkgray;
+    margin: 5px 10px;
+
+}
+
+#about-me{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top:50px ;
+}
+
+#my-skills, #contact-me{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+li{
+    display: flex;
+    flex-direction: row;
+}
+
+ul{
+    background-color: bisque;
+    padding: 20px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* project session */
+#projects {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#projects div{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+}
+
+#projects img{
+    width: 200px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+#contacts{
+    margin-top: 50px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contacts h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contacts .grid-class{
+    border-radius: 20px;
+    margin: 50px 10px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+#contacts .grid-class div{
+    background-color: bisque;
+    width: 200px;
+    margin: 10px 50px;
+    padding: 0 20px;
+    border-radius: 20px;
+}
+
+form input{
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+label{
+    display: block;
+}
+
+button{
+    margin: 10px 0px;
+    padding:10px 91px;
+    display: block;
+}
+
+footer{
+    background-color: darkgrey;
+    padding: 20px;
+    margin: auto;
+}
+
+
+/* hover states */
+
+a:hover{
+    color: bisque;
+}
+
+/* media size for min-width 600px  */
+@media (max-width:600px) {
+
+    nav{
+        top: 5px;
+        right: auto;
+        left: auto;
+    }
+
+    h1{
+        padding: 0 20px;
+        line-height: 2rem;
+    }
+
+    #my-skills div li{
+        display: grid;
+        grid-template-columns: auto auto auto;
+    }
+
+    #projects{
+        padding: 0 20px;
+    }
+
+    #contacts .grid-class{
+       grid-template-columns: auto;
+    }
+    
+}
